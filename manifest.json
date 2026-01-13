@@ -2,6 +2,11 @@
   "manifest_version": 3,
   "name": "YouTube Logo Normalizer",
   "version": "1.0",
+  "icons": {
+  "16": "icons/icon16.png",
+  "48": "icons/icon48.png",
+  "128": "icons/icon128.png"
+},
   "description": "Seamlessly reverts the YouTube Premium logo back to the classic, standard YouTube logo.",
   "content_scripts": [
     {
